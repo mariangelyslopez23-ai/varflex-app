@@ -2,8 +2,7 @@ import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { 
   LayoutDashboard, Package, Boxes, Printer, LogOut, Menu, 
-  ArrowLeft, Search, FileText, CheckCircle2, TrendingDown, 
-  Gauge, Download, Printer as PrinterIcon
+  ArrowLeft, Search, FileText, TrendingDown, Gauge, Download
 } from 'lucide-react';
 
 // --- DATOS SIMULADOS PARA EL PROTOTIPO ---
